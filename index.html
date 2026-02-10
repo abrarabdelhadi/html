@@ -1,0 +1,84 @@
+<html>
+<head>
+  <title>Example1</title>
+  <style>
+table, th, td {
+  border: 1px solid black;
+}
+</style>
+</head>
+<body>  
+  <h1>Registration Form!</h1>
+  
+  <div style="width: 700px; padding: 20px; border: 2px dotted black; ">
+    <h2 style="text-align: left;">Personal Details</h2>
+    <hr>
+    
+    <p>First Name: <input type="text"></p>
+    <p>Last Name: <input type="text"></p>
+    <p>Email: <input type="text"></p>
+    
+    <p>Gender: 
+      <input type="radio" name="gender" id="male" value="male">
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="female" value="female">
+      <label for="female">Female</label>
+    </p>
+    
+    <p>City: 
+      <select>
+        <option value="">Amman</option>
+       
+      </select>
+    </p>
+    
+    <p><button type="submit">Sign up</button></p>
+  </div>
+  
+  
+<div>
+<h3><b>What about Back-End?</b></h3>
+<ul>
+    <li>Back-end
+        <ol type="i">
+            <li>Python</li>
+            <li>PHP
+                <ol type="A" start="26">
+                    <li>Laravel</li>
+                    <li>Pure</li>
+                </ol>
+            </li>
+        </ol>
+    </li>
+</ul>
+
+</div>
+<div>
+<h3>Table num.2</h3>
+
+<table>
+    <tr>
+        <td rowspan="2">R1, Col1</td>
+        <td>R1, Col2</td>
+        <td>R1, Col3</td>
+        <td>R1, Col4</td>
+    </tr>
+    <tr>
+        <td colspan="2" rowspan="2">R2, Col2</td>
+        <td>R2, Col4</td>
+    </tr>
+    <tr>
+        <td>R3, Col1</td>
+        <td>R3, Col4</td>
+    </tr>
+    <tr>
+        <td>R4, Col1</td>
+        <td>R4, Col2</td>
+        <td colspan="2">R4, Col3</td>
+    </tr>
+</table>
+</div>
+
+</body>
+</html>
+
